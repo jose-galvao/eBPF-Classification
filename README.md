@@ -180,4 +180,4 @@ Available at **[google drive](https://drive.google.com/drive/folders/1Jc1otpAZwM
 
 ## Additional Information
 
-For more details about the system architecture, model training, and performance evaluation, please refer to the associated paper.
+For more details about the system architecture, model training, and performance evaluation, please refer to the associated papers.
