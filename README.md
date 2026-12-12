@@ -161,8 +161,8 @@ The `pyroute2` Python library is also required (`pip install pyroute2`).
 
 Available at **[google drive](https://drive.google.com/drive/folders/1Jc1otpAZwM6InJ8oTo0HxSSbh2Gsqw3o?usp=sharing)** the CSV files (separator `;`) contain the per-packet results of the experiments:
 
-- **`latencias_comum_8.csv`**
-- **`latencias_por_pacote_4.csv`**
+- **`latencias_comum_17.csv`**
+- **`latencias_por_pacote_16.csv`**
 
 | Column | Description |
 |---|---|
@@ -170,7 +170,7 @@ Available at **[google drive](https://drive.google.com/drive/folders/1Jc1otpAZwM
 | `TIME_S` | Packet timestamp (Unix epoch, seconds) |
 | `LATENCY_MS` | Packet latency (ms) |
 | `INF_US` | Random Forest inference time (µs) |
-| `PROC_US` | Total processing time in the host, from ingress to egress (µs) |
+| `PROC_US` | Total processing time in the host (UPF), from ingress to egress (µs) |
 
 ---
 
