@@ -159,10 +159,14 @@ The `pyroute2` Python library is also required (`pip install pyroute2`).
 
 ### Data
 
-Available at **[google drive](https://drive.google.com/drive/folders/1Jc1otpAZwM6InJ8oTo0HxSSbh2Gsqw3o?usp=sharing)** the CSV files (separator `;`) contain the per-packet results of the experiments:
+Available at **[google drive](https://drive.google.com/drive/folders/1Jc1otpAZwM6InJ8oTo0HxSSbh2Gsqw3o?usp=sharing)** the pcaps and CSV files (separator `;`) contain the per-packet results of the experiments:
 
 - **`latencias_comum_17.csv`**
 - **`latencias_por_pacote_16.csv`**
+- **`vm1_carga_16.pcap`** - UE traffic for offloading scenario
+- **`vm1_carga_17.pcap`** - UE traffic for scenario without offloading
+- **`vm3_carga_16.pcap`** - DN traffic for offloading scenario
+- **`vm3_carga_17.pcap`** - DN traffic for scenario without offloading
 
 | Column | Description |
 |---|---|
